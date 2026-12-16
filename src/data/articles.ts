@@ -280,6 +280,14 @@ export const articles: ArticleInfo[] = [
     date: '2026.11.13',
     summary: '從童年與姊姊隨興歌唱的回憶，寫到教學時以歌聲陪伴孩子；並錄下思念姊姊時常唱的〈輕笑〉與數首舊日歌曲。',
   },
+  {
+    slug: '到彼岸，就是回家—如何離一切諸相',
+    title: '到彼岸，就是回家—如何離一切諸相',
+    author: '唐宗浩',
+    category: '掛單文集',
+    date: '2026.12.16',
+    summary: '到彼岸，不是向外尋找，而是回到心靈的家。從《心經》《金剛經》出發，結合儒釋道經典與心理學，逐一解讀我相、人相、眾生相與壽者相；透過專注創造、關係療癒、放下助人的執著與靜坐呼吸，在日常中鬆開四種幻象，回歸性命，安住當下。',
+  },
 ]
 
 export function getArticleBySlug(slug: string): ArticleInfo | undefined {
