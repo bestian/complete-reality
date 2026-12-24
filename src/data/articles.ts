@@ -288,6 +288,14 @@ export const articles: ArticleInfo[] = [
     date: '2026.12.16',
     summary: '到彼岸，不是向外尋找，而是回到心靈的家。從《心經》《金剛經》出發，結合儒釋道經典與心理學，逐一解讀我相、人相、眾生相與壽者相；透過專注創造、關係療癒、放下助人的執著與靜坐呼吸，在日常中鬆開四種幻象，回歸性命，安住當下。',
   },
+  {
+    slug: '去彼取此，回歸真全',
+    title: '去彼取此，回歸真全',
+    author: '唐宗浩',
+    category: '掛單文集',
+    date: '2026.12.24',
+    summary: '從《道德經》「去彼取此」出發，分享五卡練習、睡前放鬆與呼吸練習三道關卡：辨認生命中真正重要的事物，放下對未來的焦慮與執著，在日常靜心中逐步鬆開雜念，回歸完整而真實的生命。',
+  },
 ]
 
 export function getArticleBySlug(slug: string): ArticleInfo | undefined {
