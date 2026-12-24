@@ -83,6 +83,11 @@ Vite、Wrangler 與 Cloudflare Vite plugin 雖屬開發相依套件，
 其漏洞仍可能影響開發機與 CI。更新後需執行完整建置並驗證開發服務，
 同時保留 `www/` 下重新產生的預渲染檔案。
 
+目前安全修補基準為 `@cloudflare/vite-plugin` 1.72.4 與 Wrangler 4.177.0，
+由上游相依鏈帶入已修補的 `ws` 8.23.1 與 `semver` 7.8.6。
+請保留 `package-lock.json`，以 `npm ci` 重現已驗證的版本；
+不使用 `npm audit fix --force` 跨主要版本升級，以免影響既有建置與 UI。
+
 ### 部署到 Cloudflare
 
 ```bash
